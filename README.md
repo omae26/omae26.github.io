@@ -1,17 +1,17 @@
 # Teresia Kemunto Omae — Portfolio
 
-A fast, dependency-free portfolio (plain HTML, CSS and JavaScript). No build step, so it works directly on GitHub Pages.
+A fast, dependency-free portfolio (plain HTML, CSS and JavaScript). 
 
-## Publish it on GitHub Pages (about 5 minutes)
+## Publish it on GitHub Pages
 
 1. Sign in to GitHub and click **New repository**.
-2. Name it **`omae26.github.io`** (exactly this name). Make it **Public**. Do not add a README. Click **Create repository**.
+2. Name it **`omae26.github.io`** . Make it **Public**.. Click **Create repository**.
 3. On the empty repo page click **uploading an existing file**. Drag in **everything inside this folder** (`index.html`, `css`, `js`, `data`, `assets`, `.nojekyll`, `README.md`). Click **Commit changes**.
    - Make sure `index.html` sits at the top level of the repo, not inside another folder.
 4. Go to **Settings → Pages**. Under *Build and deployment*, set **Source: Deploy from a branch**, **Branch: main**, folder **/ (root)**, then **Save**.
 5. Wait 1–2 minutes. Your site is live at `https://omae26.github.io`.
 
-## Everyday updates (no coding)
+## Everyday updates 
 
 Everything you'd change is in **`data/content.js`**.
 
