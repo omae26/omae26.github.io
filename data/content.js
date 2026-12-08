@@ -311,7 +311,7 @@ window.SITE = {
      image (optional): a picture in assets/certs/, shown as a preview.         */
   certificates: [
     { title: "Google IT Support Professional Certificate", issuer: "Coursera", type: "certification", status: "Ongoing", year: "", link: "", file: "", image: "" },
-    { title: "Network Basics", issuer: "Cisco Networking Academy", type: "certification", status: "Completed", year: "", link: "", file: "", image: "" },
+    { title: "Networking Basics", issuer: "Cisco Networking Academy", type: "certification", status: "Completed", year: "", link: "", file: "", image: "" },
     { title: "IT Customer Support Basics", issuer: "Cisco Networking Academy", type: "certification", status: "Completed", year: "", link: "", file: "", image: "" },
     { title: "Soft Skills Training", issuer: "McKinsey Forward Program", type: "course", status: "Completed", year: "", link: "", file: "", image: "" },
     { title: "CyberHer Africa: SOC Masterclass", issuer: "CTFROOM RangeTime · with Internet Society Kenya, Swift Limited & CyberYetu", type: "course", status: "Completed", year: "Oct 2026",
