@@ -321,7 +321,7 @@ window.SITE = {
       learned: ["OSI & TCP/IP, packet analysis with Wireshark and tcpdump", "Cisco routing, switching and site-to-site IPsec VPNs", "Hands-on labs with written reports every week"] }
   ],
 
-  /* ---------- Toolbox ---------- 
+  /* ---------- Toolbox ---------- */
   tools: [
     { group: "Networking", items: ["IP addressing", "DNS", "DHCP", "LAN/WAN", "VLAN", "VPN/IPSec", "Wireshark", "tcpdump", "Cisco IOS CLI", "Packet Tracer"] },
     { group: "Systems", items: ["Windows Admin", "Linux", "Active Directory", "OS imaging", "Patching & updates"] },
@@ -331,4 +331,3 @@ window.SITE = {
     { group: "Industrial", items: ["Motors", "Generators", "Industrial control systems"] }
   ]
 };
-*/
